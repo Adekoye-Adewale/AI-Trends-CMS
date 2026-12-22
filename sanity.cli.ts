@@ -3,11 +3,11 @@ import {defineCliConfig} from 'sanity/cli'
 export default defineCliConfig({
   api: {
     projectId: 'k37ih5sn',
-    dataset: 'production'
+    dataset: 'production',
   },
-  /**
-   * Enable auto-updates for studios.
-   * Learn more at https://www.sanity.io/docs/cli#auto-updates
-   */
-  autoUpdates: true,
+  studioHost: 'thrivvrs-cms',
+  deployment: {
+    appId: 'opvasswj0aznkpsxu81zw9kz',
+    autoUpdates: true,
+  },
 })
